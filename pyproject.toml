@@ -7,5 +7,5 @@ requires-python = ">=3.12"
 dependencies = [
     "loguru>=0.8.0",
     "pydantic>=2.14.4",
-    "pygithub>=2.10.0",
+    "pygithub>=2.11.0",
 ]
