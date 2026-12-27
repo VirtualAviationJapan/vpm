@@ -6,6 +6,9 @@ on:
       - master
     paths:
       - "vpm.json"
+      - "*.html"
+      - "*.md"
+      - ".github/workflows/publish.yml"
   workflow_dispatch:
 
 permissions:
